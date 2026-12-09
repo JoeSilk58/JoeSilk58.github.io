@@ -1,7 +1,6 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
 [COVID-19](covid19.html) | [Kilauea](kilauea.html) |
-[Lake District](lake-district.html) | [Shrimp Farm](shrimp-farm.html)
-
+[Urban Trees](urban-trees.html) | [Shrimp Farm](shrimp-farm.html)
 ---
 
 # COVID-19 Case Rates by ZIP Code, New York City, 2020
