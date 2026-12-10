@@ -19,3 +19,4 @@ As I continue developing my GIS skills, I want to focus on applying mapping and 
 
 My goal is to combine my experience in public safety with the technical skills I am learning through GIS to support better decision-making and improve emergency response.
 
+joseph.silk2@fire.ca.gov
