@@ -1,3 +1,6 @@
+[Home](index.md) | [About](about.md) | [COVID-19](covid19.md) | [Kilauea](kilauea.md) | [Urban Trees](urban-trees.md) | [Shrimp Farm](shrimp-farm.md)
+
+---
 # About Joseph Silk
 
 
