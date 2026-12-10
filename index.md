@@ -13,25 +13,25 @@ This portfolio includes projects I have completed using ArcGIS Pro and ArcGIS On
 
 A map examining COVID-19 case rates across New York City ZIP codes. This project demonstrates how mapping rates rather than total cases can help compare areas with different population sizes.
 
-[View COVID-19 Project](covid19.html)
+[View COVID-19 Project](covid19.md)
 
 ### 2. 2018 Kīlauea Volcanic Eruption
 
 An analysis using Landsat satellite imagery to examine how the 2018 eruption changed the surrounding landscape.
 
-[View Kīlauea Project](kilauea.html)
+[View Kīlauea Project](kilauea.md)
 
 ### 3. Urban Tree Suitability – Vancouver Japantown
 
 A GIS analysis identifying potential locations for additional urban tree planting by examining existing vegetation, streets, and available planting areas.
 
-[View Urban Tree Project](urban-trees.html)
+[View Urban Tree Project](urban-trees.md)
 
 ### 4. Shrimp Farm Site Suitability – Gulf of Nicoya, Costa Rica
 
 A raster-based suitability analysis combining distance to salt water, rivers, and roads, along with slope and land cover, to identify potential shrimp farming locations.
 
-[View Shrimp Farm Project](shrimp-farm.html) | [Interactive ArcGIS Map](https://arcg.is/1H5eOW7)
+[View Shrimp Farm Project](shrimp-farm.md) | [Interactive ArcGIS Map](https://arcg.is/1H5eOW7)
 
 ---
 
