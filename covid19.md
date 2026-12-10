@@ -1,4 +1,4 @@
-[Home](index.md) | [About](about.md) | [Resume](resume.md) | [COVID-19](covid19.md) | [Kilauea](kilauea.md) | [Urban Trees](urban-trees.md) | [Shrimp Farm](shrimp-farm.md)
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [COVID-19](covid19.html) | [Kilauea](kilauea.html) | [Urban Trees](urban-trees.html) | [Shrimp Farm](shrimp-farm.html)
 
 ---
 
@@ -18,9 +18,9 @@ What were COVID rates in New York City in 2020?
 
 ## Data
 
-COVID-19 data from the New York City Department of Health and Mental Hygiene.
+COVID-19 case-rate data from the New York City Department of Health and Mental Hygiene for 2020.
 
-https://www.nyc.gov/site/doh/covid/covid-19-data-totals.page
+Source: https://www.nyc.gov/site/doh/covid/covid-19-data-totals.page
 
 ## Method
 
@@ -36,7 +36,7 @@ The map gives a general picture of how case rates differed across ZIP codes, but
 
 ## What I would do differently
 
-[We will write this section together.]
+If I were to complete this project again, I would look for additional data to help explain why COVID-19 case rates differed between ZIP codes. I would also consider comparing case rates over different time periods to show how the pandemic changed across New York City.
 
 ---
 
