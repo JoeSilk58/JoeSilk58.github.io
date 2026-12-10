@@ -1,4 +1,6 @@
+[Home](index.md) | [About](about.md) | [COVID-19](covid19.md) | [Kilauea](kilauea.md) | [Urban Trees](urban-trees.md) | [Shrimp Farm](shrimp-farm.md)
 
+---
 # Joseph Silk
 
 Welcome to my GIS portfolio. I am currently studying Emergency Management and Homeland Security at Moreno Valley College. My goal is to use GIS mapping and spatial analysis to better understand situations and support decision-making in emergency management and public safety.
