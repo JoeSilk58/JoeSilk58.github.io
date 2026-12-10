@@ -6,7 +6,7 @@
 
 **Tools:** ArcGIS Online, StoryMaps, Landsat imagery
 
-**Completed:** October 2026
+**Completed:** September 2026
 
 ![Landsat satellite imagery showing the 2018 Kīlauea volcanic eruption](images/kilauea%20eruption%20pic.png)
 
