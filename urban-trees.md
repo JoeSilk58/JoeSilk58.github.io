@@ -6,7 +6,7 @@
 
 **Tools:** ArcGIS Pro, ArcGIS Online
 
-**Completed:** December 2026
+**Completed:** Novemeber 2026
 
 ![Urban tree suitability map showing tree locations, buffers, and suitability areas in Vancouver Japantown](images/urban_tree_suitability.png)
 
