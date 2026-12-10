@@ -1,4 +1,4 @@
-[Home](index.md) | [About](about.md) | [COVID-19](covid19.md) | [Kilauea](kilauea.md) | [Urban Trees](urban-trees.md) | [Shrimp Farm](shrimp-farm.md)
+[Home](index.md) | [About](about.md) | [Resume](resume.md) | [COVID-19](covid19.md) | [Kilauea](kilauea.md) | [Urban Trees](urban-trees.md) | [Shrimp Farm](shrimp-farm.md)
 
 ---
 
