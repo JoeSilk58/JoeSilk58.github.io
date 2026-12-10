@@ -6,7 +6,7 @@
 
 **Tools:** ArcGIS Pro
 
-**Completed:** October 2026
+**Completed:** September 2026
 
 ![Map showing COVID-19 case rates by ZIP code in New York City](images/COVID19_CaseRates_NYC_JSilk.png)
 
