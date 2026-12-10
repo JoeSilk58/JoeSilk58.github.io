@@ -1,10 +1,6 @@
-
-[Home](index.html) | [About](about.html) | [Resume](resume.html) |
-[COVID-19](covid19.html) | [Kilauea](kilauea.html) |
-[Urban Trees](urban-trees.html) | [Shrimp Farm](shrimp-farm.html)
+[Home](index.md) | [About](about.md) | [Resume](resume.md) | [COVID-19](covid19.md) | [Kilauea](kilauea.md) | [Urban Trees](urban-trees.md) | [Shrimp Farm](shrimp-farm.md)
 
 ---
-
 # Shrimp Farm Site Suitability – Gulf of Nicoya, Costa Rica
 
 **Tools:** ArcGIS Pro, Raster Calculator, Spatial Analysis
