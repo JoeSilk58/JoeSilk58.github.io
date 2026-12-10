@@ -1,4 +1,4 @@
-[Home](index.md) | [About](about.md) | [Resume](resume.md) | [COVID-19](covid19.md) | [Kilauea](kilauea.md) | [Urban Trees](urban-trees.md) | [Shrimp Farm](shrimp-farm.md)
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [COVID-19](covid19.html) | [Kilauea](kilauea.html) | [Urban Trees](urban-trees.html) | [Shrimp Farm](shrimp-farm.html)
 
 ---
 
@@ -20,7 +20,7 @@ How did the 2018 Kīlauea eruption change the land surrounding the volcano?
 
 Landsat satellite imagery from the U.S. Geological Survey and resources from Esri's Learn ArcGIS tutorial.
 
-https://www.usgs.gov/landsat-missions
+Source: https://www.usgs.gov/landsat-missions
 
 ## Method
 
@@ -36,9 +36,8 @@ The satellite images only show what the area looked like when each image was tak
 
 ## What I would do differently
 
-[We will write this section together.]
+If I were to complete this project again, I would include more satellite images from different dates to get a better understanding of how the landscape changed over time. I would also look at additional information about nearby communities and infrastructure to better understand how the eruption affected the surrounding area, not just the physical landscape.
 
 ---
 
 [Back to all projects](index.html)
-
